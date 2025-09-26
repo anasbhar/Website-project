@@ -1,0 +1,3 @@
+2:anas:Dog:Domestic:0.5:Male:Children::Anas:anas@gmail.com
+3:anas:Cat:Domestic:10.5:Male:Children::Anas:anas@gmail.com
+4:anas:Dog:Domestif:0.5:Male:Children::Anas:anas@gmail.cmo

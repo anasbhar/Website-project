@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration - Adopt A-Cat/Dog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="body">
+    <div id="header">
+        <img src="animal_freecopyright.jpg" alt="Adopt A-Cat/Dog Logo">
+        <h1>Adopt A Cat/Dog</h1>
+        <p id="time" style="text-align: right;"></p>
+    </div>
+    
+    <div id="main">
+        <section>
+            <h2>Create an Account</h2>
+            <form id="registerForm" method="POST" action="/register">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+                <p>Usernames may only contain letters and digits.</p>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <p>Password must be at least 4 characters long and contain at least one letter and one digit.</p>
+
+                <button type="submit">Create Account</button>
+                <p id="account-error" style="color:red;"></p>
+                <p id="account-success" style="color:green;"></p>
+            </form>
+        </section>
+    </div>
+    
+    <div id="nav">
+        <ul>
+            <li><a href="../pet_website.html">Home</a></li>
+            <li><a href="pet-search.html">Find a Dog/Cat</a></li>
+            <li><a href="dog-care.html">Dog Care</a></li>
+            <li><a href="cat-care.html">Cat Care</a></li>
+            <li><a href="user-registration.html">Create Account</a></li>
+            <li><a href="pet-giveaway.html">Have a Pet to Give Away</a></li>
+            <li><a href="user-dashboard.html">Dashboard</a></li>
+            <li><a href="user-logout.html">Logout</a></li>
+            <li><a href="contact-us.html">Contact Us</a></li>
+        </ul>
+    </div>
+    
+    <div id="footer">
+        <p>&copy; 2025 Adopt A-Cat/Dog | <a href="privacy-policy.html">Privacy/Disclaimer</a></p>
+    </div>
+    <script src="../js_pet.js"></script>
+</body>
+</html>
